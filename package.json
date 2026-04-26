@@ -1,0 +1,17 @@
+{
+  "name": "promesas_practica",
+  "version": "1.0.0",
+  "description": "Práctica con Promesas en Node Js (Desarrollo de sistemas Web: Back end)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Práctica",
+    "Node",
+    "Js",
+    "Promesas"
+  ],
+  "author": "Nahuel Borja",
+  "license": "ISC"
+}
