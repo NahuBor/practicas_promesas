@@ -13,5 +13,8 @@
     "Promesas"
   ],
   "author": "Nahuel Borja",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "colors": "^1.4.0"
+  }
 }
