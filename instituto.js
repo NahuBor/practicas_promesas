@@ -105,11 +105,5 @@ function separadorBarra () {
     return console.log("/////////////////////////////////////////")
 }
 
-console.log("----------- Ejecutando flujo con alumno sin correlativas adeudedadas -----------" .yellow)
-separadorBarra()
-procesarInscripcion(alumno, 'Algebra A')
-setTimeout(() => {
-    separadorBarra()
-    console.log("----------- Ejecutando flujo con alumno con correlativas adeudadas -----------" .yellow)
-    procesarInscripcion(alumnoSaldoNegativo, 'Algebra A')
-}, 8000)
+module.exports = {procesarInscripcion, alumno, alumnoSaldoNegativo}
+

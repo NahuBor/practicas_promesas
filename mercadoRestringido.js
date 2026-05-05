@@ -127,15 +127,7 @@ const procesarOperacionDeVenta = async (nombreProducto, productos, cantAVender) 
     }
 }
 
-console.log("----------- Ejecutando flujo con un producto disponible en stock -----------" .yellow)
-procesarOperacionDeVenta('Alfajor Jorgito de Chocolate', productos, 3)
-setTimeout(() => {
-    console.log("----------- Ejecutando flujo con un producto no disponible en stock -----------" .yellow)
-    procesarOperacionDeVenta('Don Satur', productos, 1)
-}, 8000)
-setTimeout(() => {
-    console.log("----------- Ejecutando flujo sin tinta suficiente para imprimir la etiqueta -----------" .yellow)
-    procesarOperacionDeVenta('Arroz', productos, 1)
-}, 15000)
 
+
+module.exports = {procesarOperacionDeVenta, productos}
 

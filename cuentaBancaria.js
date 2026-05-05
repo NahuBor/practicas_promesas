@@ -97,14 +97,5 @@ function separador () {
     console.log("-----------------------------------------------------")
 }
 
-separador()
-console.log("Probando transferencia con saldo positivo..." .yellow)
-// Ejecutamos la función procesarOperacionDeTransferencia y le pasamos los parámetros correspondientes
-// Se implementa un setTimeOut luego para demostrar los dos ejemplos, el primero con saldo positivo
-// Y el segundo en saldo negativo.
-procesarOperacionDeTransferencia(cuentas[0], 5000, cuentas[1])
-setTimeout(() => {
-    separador()
-    console.log("Probando transferencia con saldo negativo..." .yellow)
-    procesarOperacionDeTransferencia(cuentas[2], 10000, cuentas[1])
-}, 16000)
+module.exports = {procesarOperacionDeTransferencia, cuentas}
+
